@@ -34,7 +34,6 @@ data class ImdbTitle(
 
 object ApiConfig {
     const val RAPID_API_KEY = "YOUR_RAPIDAPI_KEY"
-        //"YOUR_RAPIDAPI_KEY"  // <- your key
 
     const val RAPID_API_HOST = "imdb236.p.rapidapi.com"
     const val BASE_URL = "https://imdb236.p.rapidapi.com/"
