@@ -12,3 +12,7 @@ I built the voting screen, reworked the home and movie detail screens, and added
 
 - Kotlin
 - Jetpack Compose
+
+## Setup
+
+Put your own RapidAPI key in `app/src/main/java/com/example/watchnext/MoiveApiService.kt`, replacing `YOUR_RAPIDAPI_KEY`.
